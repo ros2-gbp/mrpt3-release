@@ -2,6 +2,18 @@
 Changelog for package mrpt_system
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+3.8.0 (2026-12-01)
+------------------
+
+3.7.0 (2026-11-28)
+------------------
+* Don't unload plugin modules at program exit, avoiding crashes in destructors of other static registries (`#1517 <https://github.com/MRPT/mrpt/issues/1517>`_)
+* CRateTimer::sleep() no longer asserts on waits of a whole number of seconds
+* getShareMRPTDir(): fix the fallback path relative to the executable
+* deleteFilesInDirectory() no longer deletes the contents of linked directories
+* encodeUTF8() no longer drops characters from U+0800 on; decodeUTF8() no longer hangs or reads past the end on invalid input
+* Contributors: Jose Luis Blanco-Claraco
+
 3.6.4 (2026-11-20)
 ------------------
 
