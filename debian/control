@@ -1,0 +1,12 @@
+Source: ros-jazzy-mrpt-examples-cpp
+Section: misc
+Priority: optional
+Maintainer: "Jose-Luis Blanco-Claraco" <joseluisblancoc@gmail.com>
+Build-Depends: debhelper (>= 9.0.0), cmake, ros-jazzy-mrpt-bayes, ros-jazzy-mrpt-common, ros-jazzy-mrpt-comms, ros-jazzy-mrpt-containers, ros-jazzy-mrpt-core, ros-jazzy-mrpt-data, ros-jazzy-mrpt-graphs, ros-jazzy-mrpt-graphslam, ros-jazzy-mrpt-gui, ros-jazzy-mrpt-hwdrivers, ros-jazzy-mrpt-imgui, ros-jazzy-mrpt-imgui-vendor, ros-jazzy-mrpt-io, ros-jazzy-mrpt-libapps-cli, ros-jazzy-mrpt-libapps-gui, ros-jazzy-mrpt-maps, ros-jazzy-mrpt-math, ros-jazzy-mrpt-nav, ros-jazzy-mrpt-obs, ros-jazzy-mrpt-opengl, ros-jazzy-mrpt-poses, ros-jazzy-mrpt-random, ros-jazzy-mrpt-rtti, ros-jazzy-mrpt-serialization, ros-jazzy-mrpt-slam, ros-jazzy-mrpt-system, ros-jazzy-mrpt-topography, ros-jazzy-mrpt-typemeta, ros-jazzy-ros-workspace
+Homepage: https://www.mrpt.org/
+Standards-Version: 3.9.2
+
+Package: ros-jazzy-mrpt-examples-cpp
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-jazzy-mrpt-bayes, ros-jazzy-mrpt-common, ros-jazzy-mrpt-comms, ros-jazzy-mrpt-containers, ros-jazzy-mrpt-core, ros-jazzy-mrpt-data, ros-jazzy-mrpt-graphs, ros-jazzy-mrpt-graphslam, ros-jazzy-mrpt-gui, ros-jazzy-mrpt-hwdrivers, ros-jazzy-mrpt-imgui, ros-jazzy-mrpt-imgui-vendor, ros-jazzy-mrpt-io, ros-jazzy-mrpt-libapps-cli, ros-jazzy-mrpt-libapps-gui, ros-jazzy-mrpt-maps, ros-jazzy-mrpt-math, ros-jazzy-mrpt-nav, ros-jazzy-mrpt-obs, ros-jazzy-mrpt-opengl, ros-jazzy-mrpt-poses, ros-jazzy-mrpt-random, ros-jazzy-mrpt-rtti, ros-jazzy-mrpt-serialization, ros-jazzy-mrpt-slam, ros-jazzy-mrpt-system, ros-jazzy-mrpt-topography, ros-jazzy-mrpt-typemeta, ros-jazzy-ros-workspace
+Description: C++ examples demonstrating MRPT functionality
