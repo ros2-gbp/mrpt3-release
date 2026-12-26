@@ -1,0 +1,12 @@
+Source: ros-rolling-mrpt-apps-gui
+Section: misc
+Priority: optional
+Maintainer: "Jose-Luis Blanco-Claraco" <joseluisblancoc@gmail.com>
+Build-Depends: debhelper (>= 9.0.0), cmake, libeigen3-dev, libglfw3-dev, ros-rolling-mrpt-common, ros-rolling-mrpt-graphs, ros-rolling-mrpt-graphslam, ros-rolling-mrpt-gui, ros-rolling-mrpt-hwdrivers, ros-rolling-mrpt-img, ros-rolling-mrpt-imgui, ros-rolling-mrpt-imgui-vendor, ros-rolling-mrpt-kinematics, ros-rolling-mrpt-libapps-cli, ros-rolling-mrpt-libapps-gui, ros-rolling-mrpt-maps, ros-rolling-mrpt-nav, ros-rolling-mrpt-obs, ros-rolling-mrpt-opengl, ros-rolling-mrpt-slam, ros-rolling-mrpt-tfest, ros-rolling-mrpt-topography, ros-rolling-ros-workspace
+Homepage: https://www.mrpt.org/
+Standards-Version: 3.9.2
+
+Package: ros-rolling-mrpt-apps-gui
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, libglfw3-dev, ros-rolling-mrpt-common, ros-rolling-mrpt-graphs, ros-rolling-mrpt-graphslam, ros-rolling-mrpt-gui, ros-rolling-mrpt-hwdrivers, ros-rolling-mrpt-img, ros-rolling-mrpt-imgui, ros-rolling-mrpt-imgui-vendor, ros-rolling-mrpt-kinematics, ros-rolling-mrpt-libapps-cli, ros-rolling-mrpt-libapps-gui, ros-rolling-mrpt-maps, ros-rolling-mrpt-nav, ros-rolling-mrpt-obs, ros-rolling-mrpt-opengl, ros-rolling-mrpt-slam, ros-rolling-mrpt-tfest, ros-rolling-mrpt-topography, ros-rolling-ros-workspace
+Description: MRPT graphical user interface applications
