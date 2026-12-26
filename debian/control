@@ -1,0 +1,12 @@
+Source: ros-humble-mrpt-examples-cpp
+Section: misc
+Priority: optional
+Maintainer: "Jose-Luis Blanco-Claraco" <joseluisblancoc@gmail.com>
+Build-Depends: debhelper (>= 9.0.0), cmake, ros-humble-mrpt-bayes, ros-humble-mrpt-common, ros-humble-mrpt-comms, ros-humble-mrpt-containers, ros-humble-mrpt-core, ros-humble-mrpt-data, ros-humble-mrpt-graphs, ros-humble-mrpt-graphslam, ros-humble-mrpt-gui, ros-humble-mrpt-hwdrivers, ros-humble-mrpt-imgui, ros-humble-mrpt-imgui-vendor, ros-humble-mrpt-io, ros-humble-mrpt-libapps-cli, ros-humble-mrpt-libapps-gui, ros-humble-mrpt-maps, ros-humble-mrpt-math, ros-humble-mrpt-nav, ros-humble-mrpt-obs, ros-humble-mrpt-opengl, ros-humble-mrpt-poses, ros-humble-mrpt-random, ros-humble-mrpt-rtti, ros-humble-mrpt-serialization, ros-humble-mrpt-slam, ros-humble-mrpt-system, ros-humble-mrpt-topography, ros-humble-mrpt-typemeta, ros-humble-ros-workspace
+Homepage: https://www.mrpt.org/
+Standards-Version: 3.9.2
+
+Package: ros-humble-mrpt-examples-cpp
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-humble-mrpt-bayes, ros-humble-mrpt-common, ros-humble-mrpt-comms, ros-humble-mrpt-containers, ros-humble-mrpt-core, ros-humble-mrpt-data, ros-humble-mrpt-graphs, ros-humble-mrpt-graphslam, ros-humble-mrpt-gui, ros-humble-mrpt-hwdrivers, ros-humble-mrpt-imgui, ros-humble-mrpt-imgui-vendor, ros-humble-mrpt-io, ros-humble-mrpt-libapps-cli, ros-humble-mrpt-libapps-gui, ros-humble-mrpt-maps, ros-humble-mrpt-math, ros-humble-mrpt-nav, ros-humble-mrpt-obs, ros-humble-mrpt-opengl, ros-humble-mrpt-poses, ros-humble-mrpt-random, ros-humble-mrpt-rtti, ros-humble-mrpt-serialization, ros-humble-mrpt-slam, ros-humble-mrpt-system, ros-humble-mrpt-topography, ros-humble-mrpt-typemeta, ros-humble-ros-workspace
+Description: C++ examples demonstrating MRPT functionality
