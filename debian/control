@@ -1,0 +1,12 @@
+Source: ros-rolling-mrpt-examples-cpp
+Section: misc
+Priority: optional
+Maintainer: "Jose-Luis Blanco-Claraco" <joseluisblancoc@gmail.com>
+Build-Depends: debhelper (>= 9.0.0), cmake, ros-rolling-mrpt-bayes, ros-rolling-mrpt-common, ros-rolling-mrpt-comms, ros-rolling-mrpt-containers, ros-rolling-mrpt-core, ros-rolling-mrpt-data, ros-rolling-mrpt-graphs, ros-rolling-mrpt-graphslam, ros-rolling-mrpt-gui, ros-rolling-mrpt-hwdrivers, ros-rolling-mrpt-imgui, ros-rolling-mrpt-imgui-vendor, ros-rolling-mrpt-io, ros-rolling-mrpt-libapps-cli, ros-rolling-mrpt-libapps-gui, ros-rolling-mrpt-maps, ros-rolling-mrpt-math, ros-rolling-mrpt-nav, ros-rolling-mrpt-obs, ros-rolling-mrpt-opengl, ros-rolling-mrpt-poses, ros-rolling-mrpt-random, ros-rolling-mrpt-rtti, ros-rolling-mrpt-serialization, ros-rolling-mrpt-slam, ros-rolling-mrpt-system, ros-rolling-mrpt-topography, ros-rolling-mrpt-typemeta, ros-rolling-ros-workspace
+Homepage: https://www.mrpt.org/
+Standards-Version: 3.9.2
+
+Package: ros-rolling-mrpt-examples-cpp
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-rolling-mrpt-bayes, ros-rolling-mrpt-common, ros-rolling-mrpt-comms, ros-rolling-mrpt-containers, ros-rolling-mrpt-core, ros-rolling-mrpt-data, ros-rolling-mrpt-graphs, ros-rolling-mrpt-graphslam, ros-rolling-mrpt-gui, ros-rolling-mrpt-hwdrivers, ros-rolling-mrpt-imgui, ros-rolling-mrpt-imgui-vendor, ros-rolling-mrpt-io, ros-rolling-mrpt-libapps-cli, ros-rolling-mrpt-libapps-gui, ros-rolling-mrpt-maps, ros-rolling-mrpt-math, ros-rolling-mrpt-nav, ros-rolling-mrpt-obs, ros-rolling-mrpt-opengl, ros-rolling-mrpt-poses, ros-rolling-mrpt-random, ros-rolling-mrpt-rtti, ros-rolling-mrpt-serialization, ros-rolling-mrpt-slam, ros-rolling-mrpt-system, ros-rolling-mrpt-topography, ros-rolling-mrpt-typemeta, ros-rolling-ros-workspace
+Description: C++ examples demonstrating MRPT functionality
