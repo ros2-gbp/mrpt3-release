@@ -1,0 +1,12 @@
+Source: ros-humble-mrpt-apps-gui
+Section: misc
+Priority: optional
+Maintainer: "Jose-Luis Blanco-Claraco" <joseluisblancoc@gmail.com>
+Build-Depends: debhelper (>= 9.0.0), cmake, libeigen3-dev, libglfw3-dev, ros-humble-mrpt-common, ros-humble-mrpt-graphs, ros-humble-mrpt-graphslam, ros-humble-mrpt-gui, ros-humble-mrpt-hwdrivers, ros-humble-mrpt-img, ros-humble-mrpt-imgui, ros-humble-mrpt-imgui-vendor, ros-humble-mrpt-kinematics, ros-humble-mrpt-libapps-cli, ros-humble-mrpt-libapps-gui, ros-humble-mrpt-maps, ros-humble-mrpt-nav, ros-humble-mrpt-obs, ros-humble-mrpt-opengl, ros-humble-mrpt-slam, ros-humble-mrpt-tfest, ros-humble-mrpt-topography, ros-humble-ros-workspace
+Homepage: https://www.mrpt.org/
+Standards-Version: 3.9.2
+
+Package: ros-humble-mrpt-apps-gui
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, libglfw3-dev, ros-humble-mrpt-common, ros-humble-mrpt-graphs, ros-humble-mrpt-graphslam, ros-humble-mrpt-gui, ros-humble-mrpt-hwdrivers, ros-humble-mrpt-img, ros-humble-mrpt-imgui, ros-humble-mrpt-imgui-vendor, ros-humble-mrpt-kinematics, ros-humble-mrpt-libapps-cli, ros-humble-mrpt-libapps-gui, ros-humble-mrpt-maps, ros-humble-mrpt-nav, ros-humble-mrpt-obs, ros-humble-mrpt-opengl, ros-humble-mrpt-slam, ros-humble-mrpt-tfest, ros-humble-mrpt-topography, ros-humble-ros-workspace
+Description: MRPT graphical user interface applications
